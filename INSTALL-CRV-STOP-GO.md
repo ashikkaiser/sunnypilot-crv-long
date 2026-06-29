@@ -18,8 +18,10 @@ Experimental fork that enables **openpilot alpha longitudinal** on **Honda Bosch
 
 ### Option A — Installer (easiest)
 
-1. Push this fork to your GitHub (see below).
-2. On the Comma 4, install via SunnyPilot custom installer, branch: `crv-canfd-alpha-long`.
+1. Repo: https://github.com/ashikkaiser/sunnypilot-crv-long — branch **`crv-canfd-alpha-long`**
+2. On the Comma 4, use the SunnyPilot custom installer with:
+   - **Git URL:** `https://github.com/ashikkaiser/sunnypilot-crv-long.git`
+   - **Branch:** `crv-canfd-alpha-long`
 
 ### Option B — SSH / manual on device
 
@@ -53,16 +55,10 @@ sudo reboot
 
 ## Push fork to GitHub
 
-From this machine:
+Already published:
 
-```bash
-cd /Users/ashik/Projects/crv-sunnypilot-long/sunnypilot
-git checkout -b crv-canfd-alpha-long
-git add opendbc_repo
-git commit -m "Enable alpha longitudinal on Honda Bosch CANFD for stop-and-go"
-# git remote add origin git@github.com:YOURUSER/sunnypilot-crv-long.git
-# git push -u origin crv-canfd-alpha-long
-```
+- **SunnyPilot:** https://github.com/ashikkaiser/sunnypilot-crv-long (branch `crv-canfd-alpha-long`)
+- **opendbc patch:** https://github.com/ashikkaiser/opendbc-crv-long (branch `crv-canfd-alpha-long`)
 
 ## Safety
 
